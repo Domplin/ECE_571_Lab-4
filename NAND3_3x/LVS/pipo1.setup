@@ -1,0 +1,16 @@
+case	"preserve"
+convertDot	"node"
+convertPin	"geometry"
+hierDepth	32
+labelCase	"preserve"
+labelDepth	32
+library	"Lab2"
+logFile	"/top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_3x/LVS/PIPO1.LOG"
+maxVertices	2048
+pinAttNum	0
+runDir	"/top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_3x/LVS"
+strmFile	"/top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_3x/LVS/NAND3_3x.gds.gz"
+strmVersion	5
+techLib	"tsmc18rf"
+topCell	"NAND3_3x"
+view	"layout"

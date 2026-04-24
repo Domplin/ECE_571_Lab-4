@@ -1,0 +1,8 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary NAND3_real
+B 3 B 8550 7390 metal1
+gnd! 1 gnd! 820 520 metal1
+A 4 A 3440 7410 metal1
+Q 7 Q 17410 6280 metal1
+C 2 C 16130 7380 metal1
+vdd! 5 vdd! 13840 13270 metal1

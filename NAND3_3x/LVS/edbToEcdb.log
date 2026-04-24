@@ -1,0 +1,17 @@
+
+/usr/local/cadence-2024/PEGASUS231/tools.lnx86/Pegasus/bin/64bit/edbToEcdb Output Summary
+========================================================================
+
+Delete EDB      : N
+EDB Library dir : NAND3_real_2647363.db
+ECDB dir        : ./
+Top Cell        : NAND3_real
+CDL netlist     : svdb/NAND3_real.net
+Layer map file  : svdb/NAND3_real.ecdbmap
+Text map file   : svdb/NAND3_real.ports
+Dependency map  : NAND3_real.lmap.perc
+Lvs file        : svdb/NAND3_real.lvsfile
+Float net file  : .NAND3_real.info.softchk
+threads         : 32
+debug           : 0
+Source Library  : NAND3_real_2647363

@@ -1,0 +1,34 @@
+##############################################################################################################
+#####  
+#####                                       Pegasus LVS COMPARISON
+#####  
+#####  Version                       :   23.14-s006
+#####  NVN Run Start                 :   Fri Apr 10 16:05:15 2026
+#####  ERC Summary File              :   NAND3_real.sum
+#####  Extraction Report File        :   NAND3_real.rep
+#####  Comparison Report File        :   NAND3_real.rep.cls
+#####  Top Cell                      :   NAND3_real  <vs>  NAND3_real
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty, non-executed ERC operations exist (refer to ERC Summary File)
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   Lab2 NAND3_real layout
+#####  Schematic File                :   /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_real/LVS/NAND3_real.cdl (cdl)
+#####  Rules File                    :   /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Pegasus/tsmc18rf_lvs.rul
+#####  Pin Swap File                 :   NAND3_real.rep.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 2s - (2s)
+#####  Extraction Exec Time          :   0h 0m 2s - (2s)
+#####  Extraction Peak Memory Usage  :   32.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 2s - (2s)                 
+#####  NVN Peak Memory Usage         :   336.73MB
+#####  LVS Total CPU Time            :   0h 0m 2s - (2s)                 
+#####  LVS Total Exec Time           :   0h 0m 4s - (4s)                 
+#####  LVS Total Peak Memory Usage   :   336.73MB
+#####  
+##############################################################################################################
+
+

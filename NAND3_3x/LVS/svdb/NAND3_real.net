@@ -1,0 +1,41 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : NAND3_real                                   *
+* Netlisted  : Fri Apr 10 16:05:11 2026                     *
+* Pegasus Version: 23.14-s006 Thu Jan 25 18:41:38 PST 2024  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(N) ngate tndiff(D) poly(G) tndiff(S) psub(B)
+*.DEVTMPLT 1 MP(P) pgate tpdiff(D) poly(G) tpdiff(S) nxwell(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: NAND3_real                                      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt NAND3_real A B C Q gnd! vdd!
+** N=8 EP=6 FDC=24
+M0 Q A 6 gnd! N L=1.8e-07 W=2.5e-06 $X=4060 $Y=2020 $dt=0
+M1 6 A Q gnd! N L=1.8e-07 W=2.5e-06 $X=5120 $Y=2020 $dt=0
+M2 Q A 6 gnd! N L=1.8e-07 W=2.5e-06 $X=6180 $Y=2020 $dt=0
+M3 6 A Q gnd! N L=1.8e-07 W=2.5e-06 $X=7240 $Y=2020 $dt=0
+M4 6 B 8 gnd! N L=1.8e-07 W=2.5e-06 $X=10120 $Y=2020 $dt=0
+M5 8 B 6 gnd! N L=1.8e-07 W=2.5e-06 $X=11180 $Y=2020 $dt=0
+M6 6 B 8 gnd! N L=1.8e-07 W=2.5e-06 $X=12240 $Y=2020 $dt=0
+M7 8 B 6 gnd! N L=1.8e-07 W=2.5e-06 $X=13300 $Y=2020 $dt=0
+M8 8 C gnd! gnd! N L=1.8e-07 W=2.5e-06 $X=16300 $Y=2020 $dt=0
+M9 gnd! C 8 gnd! N L=1.8e-07 W=2.5e-06 $X=17360 $Y=2020 $dt=0
+M10 8 C gnd! gnd! N L=1.8e-07 W=2.5e-06 $X=18420 $Y=2020 $dt=0
+M11 gnd! C 8 gnd! N L=1.8e-07 W=2.5e-06 $X=19480 $Y=2020 $dt=0
+M12 Q A vdd! vdd! P L=1.8e-07 W=3.5e-06 $X=4060 $Y=8550 $dt=1
+M13 vdd! A Q vdd! P L=1.8e-07 W=3.5e-06 $X=5120 $Y=8550 $dt=1
+M14 Q A vdd! vdd! P L=1.8e-07 W=3.5e-06 $X=6180 $Y=8550 $dt=1
+M15 vdd! A Q vdd! P L=1.8e-07 W=3.5e-06 $X=7240 $Y=8550 $dt=1
+M16 Q B vdd! vdd! P L=1.8e-07 W=3.5e-06 $X=9370 $Y=8550 $dt=1
+M17 vdd! B Q vdd! P L=1.8e-07 W=3.5e-06 $X=10430 $Y=8550 $dt=1
+M18 Q B vdd! vdd! P L=1.8e-07 W=3.5e-06 $X=11500 $Y=8550 $dt=1
+M19 vdd! B Q vdd! P L=1.8e-07 W=3.5e-06 $X=12560 $Y=8550 $dt=1
+M20 Q C vdd! vdd! P L=1.8e-07 W=3.5e-06 $X=14680 $Y=8550 $dt=1
+M21 vdd! C Q vdd! P L=1.8e-07 W=3.5e-06 $X=15740 $Y=8550 $dt=1
+M22 Q C vdd! vdd! P L=1.8e-07 W=3.5e-06 $X=16810 $Y=8550 $dt=1
+M23 vdd! C Q vdd! P L=1.8e-07 W=3.5e-06 $X=17870 $Y=8550 $dt=1
+.ends NAND3_real

@@ -1,0 +1,14 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "AND3_3x"
+  repList "auCdl schematic"
+  stopList "auCdl"
+  hierDelim "."
+  netlistDir "/top/students/UNGRAD/ECE/kaijbren/home/ECE571/TSMC_Cadence/ECE571_13_AND3/AND3_3x/"
+ )
+( model
+( "ECE571_13_AND3/AND3_3x/schematic" "AND3_3x" )
+ )
+( "AND3_3x" "ihnl/cds0/map" )
+ )

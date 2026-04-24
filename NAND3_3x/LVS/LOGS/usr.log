@@ -1,0 +1,10 @@
+Pegasus 23.14-s006 W6eUyhvWDSmkstMrnkYP8g 2026-04-10 16:05:07 2647363 linuxg4.engr.colostate.edu
+Copyright 2024 Cadence Design Systems, Inc.
+All rights reserved worldwide.
+
+INFO:    Command Line Options: -lvs -top_cell NAND3_real -log_dir LOGS -source_top_cell NAND3_real -spice /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_real/LVS/NAND3_real.spi -control /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_real/LVS/pegasuslvsctl -ui_data -gdb_data /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Pegasus/tsmc18rf_lvs.rul
+INFO:    Launch host CPU: Model: AMD EPYC 7662 64-Core Processor, OS: Rocky Linux release 8.10 (Green Obsidian), Logical cores: 64, Physical cores: 64, Cache: 512 KB, CPU Speed: 2000 MHz
+         Launch host Memory: MemTotal: 128761 MB,  MemFree: 4410 MB,  SwapTotal: 14335 MB,  SwapFree: 10289 MB,  VmallocTotal: 33554431 MB,  VmallocUsed: 512 MB
+INFO:    Current path: /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_real/LVS
+INFO:    Run directory same as current path
+INFO:    Log directory: /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_real/LVS/LOGS

@@ -1,0 +1,42 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  Lab2
+* Top Cell Name: NAND3_real
+* View Name:     schematic
+* Netlisted on:  Apr 10 16:05:04 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+*.GLOBAL vdd!
++        gnd!
+
+*.PIN vdd!
+*+    gnd!
+
+************************************************************************
+* Library Name: Lab2
+* Cell Name:    NAND3_real
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT NAND3_real A B C Q
+*.PININFO A:I B:I C:I Q:O
+MM2 Q C vdd! vdd! P l=180.0n w=3.5u m=4
+MM1 Q B vdd! vdd! P l=180.0n w=3.5u m=4
+MM0 Q A vdd! vdd! P l=180.0n w=3.5u m=4
+MM5 net2 C gnd! gnd! N l=180.0n w=2.5u m=4
+MM4 net1 B net2 gnd! N l=180.0n w=2.5u m=4
+MM3 Q A net1 gnd! N l=180.0n w=2.5u m=4
+.ENDS
+

@@ -1,0 +1,10 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary AND3_3x
+C 3 C 1015 7015 metal1
+A 6 A 6215 5715 metal1
+Q 9 Q 16215 6415 metal1
+vdd 1 vdd 315 13615 metal1
+vdd 1 vdd 6600 13860 metal1
+vss 4 vss 715 415 metal1
+vss 4 vss 6490 560 metal1
+B 5 B 3315 7815 metal1

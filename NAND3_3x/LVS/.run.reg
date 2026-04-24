@@ -1,0 +1,15 @@
+# This Pegasus GUI File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to Pegasus GUI Tools malfunction.
+# 
+"Run Directory" internal none /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_3x/LVS
+"Current Directory" internal none /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence
+"Cadence Directory" internal none /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/.cadence/
+"Job Signature" internal none IPVS_1776212199_269290
+"Pegasus Job Mode" internal none lvs
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /top/students/UNGRAD/ECE/kylewong/home/ECE571/TSMC_Cadence/Lab2/NAND3_3x/LVS/.preset.autosave
+"Pegasus Version" internal none 23.14-s006
+"Binary Name" internal none pegasusgui
+"Pegasus Build Date" internal none "Thu Jan 25 18:41:38 PST 2024"
+"Pegasus Job Time" internal none 1776212200

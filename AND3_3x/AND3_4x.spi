@@ -1,0 +1,60 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : AND3_4x                                      *
+* Netlisted  : Wed Apr 15 16:44:03 2026                     *
+* Pegasus Version: 23.14-s006 Thu Jan 25 18:41:38 PST 2024  *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MN(N) ngate tndiff(D) poly(G) tndiff(S) psub(B)
+*.DEVTMPLT 1 MP(P) pgate tpdiff(D) poly(G) tpdiff(S) nxwell(B)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmos2v_CDNS_776293034740                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmos2v_CDNS_776293034740 S D 3
+** N=4 EP=3 FDC=1
+M0 D 3 S S P L=1.8e-07 W=4e-06 $X=0 $Y=0 $dt=1
+.ends pmos2v_CDNS_776293034740
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos2v_CDNS_776293034741                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos2v_CDNS_776293034741 S D 3 4
+** N=4 EP=4 FDC=1
+M0 D 3 S 4 N L=1.8e-07 W=4e-06 $X=0 $Y=0 $dt=0
+.ends nmos2v_CDNS_776293034741
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: nmos2v_CDNS_776293034742                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt nmos2v_CDNS_776293034742 S D 3
+** N=3 EP=3 FDC=1
+M0 D 3 S S N L=1.8e-07 W=5e-06 $X=0 $Y=0 $dt=0
+.ends nmos2v_CDNS_776293034742
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pmos2v_CDNS_776293034743                        *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pmos2v_CDNS_776293034743 S D mustConnect_1_S mustConnect_0_D mustConnect_0_S 6 7
+** N=8 EP=7 FDC=4
+M0 D 6 S 7 P L=1.8e-07 W=5e-06 $X=0 $Y=0 $dt=1
+M1 mustConnect_1_S 6 D 7 P L=1.8e-07 W=5e-06 $X=720 $Y=0 $dt=1
+M2 mustConnect_0_D 6 mustConnect_1_S 7 P L=1.8e-07 W=5e-06 $X=1440 $Y=0 $dt=1
+M3 mustConnect_0_S 6 mustConnect_0_D 7 P L=1.8e-07 W=5e-06 $X=2160 $Y=0 $dt=1
+.ends pmos2v_CDNS_776293034743
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: AND3_4x                                         *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt AND3_4x A B C Q gnd! vdd!
+** N=9 EP=6 FDC=11
+X0 vdd! 2 A pmos2v_CDNS_776293034740 $T=1100 8300 0 0 $X=190 $Y=7870
+X1 vdd! 2 B pmos2v_CDNS_776293034740 $T=4600 8300 0 0 $X=3690 $Y=7870
+X2 vdd! 2 C pmos2v_CDNS_776293034740 $T=8300 8300 0 0 $X=7390 $Y=7870
+X3 7 2 A gnd! nmos2v_CDNS_776293034741 $T=1880 5300 0 180 $X=1040 $Y=950
+X4 8 7 B gnd! nmos2v_CDNS_776293034741 $T=4780 5300 0 180 $X=3940 $Y=950
+X5 gnd! 8 C gnd! nmos2v_CDNS_776293034741 $T=8180 5300 0 180 $X=7340 $Y=950
+X6 gnd! Q 2 nmos2v_CDNS_776293034742 $T=14100 1200 0 0 $X=13440 $Y=850
+X7 vdd! Q vdd! Q vdd! 2 vdd! pmos2v_CDNS_776293034743 $T=13000 7500 0 0 $X=12090 $Y=7070
+.ends AND3_4x
